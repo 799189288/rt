@@ -6,6 +6,10 @@
   <img src="assets/app-icon.png" alt="划词翻译图标" width="96" />
 </p>
 
+## 下载
+
+前往 [Releases](https://github.com/799189288/rt/releases/latest) 下载最新的 Windows 版本。下载后解压并运行 `rt.exe`，无需安装。
+
 ## 功能
 
 - `Alt + Q` 唤起翻译窗口并翻译当前选中的文本
